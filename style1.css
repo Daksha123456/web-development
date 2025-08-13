@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    max-width: 1400px;
+    background-color: beige;
+    margin: auto;
+}
+.navbarheading {
+font-size: 25px;
+font-weight: 600;
+color: blue;
+text-decoration: none;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    height: 50px;
+    }
+.iconsection a{
+            margin: 0px 10px;
+            text-decoration: none;
+            gap: 100px;
+            color: blue;
+            font-size: large;
+        }
+    
+.emailbtn {
+        background-color: black;
+        color: beige;
+
+    }
+
+.intro-session {
+    display: flex;
+    margin: 50px 0px 100px 0px;
+    align-items: center;
+    gap: 30px;
+    padding: 0px 50px;
+    }
+    .introsessioncontent {
+        flex: 1;
+        display: flex;
+        flex-direction: row;
+    }
+    h2 {
+     font-size: 25px;
+     margin-bottom: 20px;
+         }
+
+    p {
+font-size: 20px;
+    }
+ .links {
+     margin-top: 25px; 
+ }
+     a {
+     border: 2px solid;
+    transition: 0.1s;
+    color: blueviolet;
+     border-radius: 10px;
+     padding: 5px 10px;
+     text-decoration: none;  
+     margin-right: 10px;
+     margin-bottom: 10px;
+    }
+    .profile > img {
+    width:350px ;
+    border-radius: 50%;
+    }
+    .skillsection {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 100px;
+        padding: 0px 50px;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .skillsection > h2 {
+        font-size: 35px;
+    }
+    .skillsection > p {
+        margin-bottom: 20px;
+    }
+    .skillscontainer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .cells {
+        display: flex;
+        border-radius: 10px;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        width: 100px;
+        padding: 10px 20px;
+        margin: 10px;
+        border: 1.5px solid antiquewhite;
+    }    
+    .cells > img {
+        width: 50px;
+    }
